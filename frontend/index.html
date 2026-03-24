@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <title>AI 行銷助手</title>
+</head>
+<body>
+
+  <h1>AI 行銷助手</h1>
+
+  <h2>文案生成</h2>
+
+  <label>產品名稱：</label><br>
+  <input type="text" id="productName"><br><br>
+
+  <label>產品特色：</label><br>
+  <textarea id="features"></textarea><br><br>
+  <label>文案風格：</label><br>
+
+  <select id="style">
+   <option value="sales">銷售感</option>
+   <option value="warm">溫柔感</option>
+   <option value="social">IG貼文</option>
+  </select><br><br>
+  <button onclick="generateText()">生成文案</button>
+
+
+  <h3>結果：</h3>
+  <div id="result"></div>
+
+  <button onclick="copyText()">一鍵複製文案</button>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
